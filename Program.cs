@@ -1,1 +1,9 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using System;
+
+public static class Program
+{
+    public static void Main(string[] args)
+    {
+        Menu.ExibirMenuPrincipal();
+    }
+}

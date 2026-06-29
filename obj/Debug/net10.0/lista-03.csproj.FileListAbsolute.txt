@@ -12,3 +12,4 @@ C:\Users\matheus_karling\Documents\lista-03\lista-03\obj\Debug\net10.0\refint\li
 C:\Users\matheus_karling\Documents\lista-03\lista-03\obj\Debug\net10.0\lista-03.pdb
 C:\Users\matheus_karling\Documents\lista-03\lista-03\obj\Debug\net10.0\lista-03.genruntimeconfig.cache
 C:\Users\matheus_karling\Documents\lista-03\lista-03\obj\Debug\net10.0\ref\lista-03.dll
+C:\Users\matheus_karling\Documents\lista-03\lista-03\obj\Debug\net10.0\lista-03.sourcelink.json
